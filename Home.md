@@ -2,4 +2,4 @@
 
 |AAA|BBB|CCC|
 |:--|:--|:--|
-|aaa||ccc|
+|aaa|bbb|ccc|
